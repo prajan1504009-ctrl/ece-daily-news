@@ -1234,3 +1234,138 @@ Execution Time: 2026-11-30 15:53:18
 [4/4] Writing news.json, bundling standalone HTML, and updating zip packages...
 [SUCCESS] ECE Daily News updated at 2026-11-30T15:53:18.712596 (16 articles)
 Syncing updated edition with GitHub... 
+warning: in the working copy of 'data/update_log.txt', LF will be replaced by CRLF the next time Git touches it
+[main 066e077] Auto-update ECE Daily News [scheduled]
+ 5 files changed, 1803 insertions(+), 1044 deletions(-)
+ create mode 100644 data/archive/news_2026-11-30.json
+To https://github.com/prajan1504009-ctrl/ece-daily-news.git
+   5b4d456..066e077  main -> main
+Deploying new edition to Netlify (daily-ece-news.netlify.app)... 
+​
+Netlify Build                                                 
+────────────────────────────────────────────────────────────────
+​
+> Version
+  @netlify/build 37.7.6
+​
+> Flags
+  accountId: 6af477aec0a89b9bab697c33
+  deployId: 6b0d4ebca850b06823c83b66
+​
+> Current directory
+  C:\Users\wolfy\.gemini\antigravity\scratch\ece-daily-news
+​
+> Config file
+  C:\Users\wolfy\.gemini\antigravity\scratch\ece-daily-news\netlify.toml
+​
+> Context
+  production
+​
+Functions bundling                                            
+────────────────────────────────────────────────────────────────
+​
+Packaging Functions from netlify\functions directory:
+ - google-news.js
+​
+​
+(Functions bundling completed in 182ms)
+
+Deploying to Netlify
+────────────────────────────────────────────────────────────────
+
+[32mDeploy path: [39m       C:\Users\wolfy\.gemini\antigravity\scratch\ece-daily-news
+[32mFunctions path: [39m    C:\Users\wolfy\.gemini\antigravity\scratch\ece-daily-news\netlify\functions
+[32mConfiguration path: [39mC:\Users\wolfy\.gemini\antigravity\scratch\ece-daily-news\netlify.toml
+
+[33m⠋[39m Uploading blobs to deploy store...
+
+[32m√[39m Finished uploading blobs to deploy store
+[33m⠋[39m Preparing deploy...
+[33m⠋[39m Looking for a functions cache...
+[32m√[39m Deploying functions from cache (use --skip-functions-cache to override)
+[32m√[39m Deploying 39 files and 1 function
+[33m⠋[39m Checking what needs to be uploaded...
+[32m√[39m Found 5 files to upload
+[33m⠋[39m Uploading 6 files
+ »   Warning: JSONHTTPError: no records matched 422
+ »   Warning: 
+{
+  "name": "JSONHTTPError",
+  "status": 422,
+  "json": {
+    "code": 422,
+    "message": "no records matched"
+  }
+}
+
+​
+Internal error during "options.onPostBuild"                   
+────────────────────────────────────────────────────────────────
+​
+  Error message
+  JSONHTTPError: Unprocessable Entity
+​
+  Error location
+  During options.onPostBuild
+      at parseResponse (file:///C:/Users/wolfy/AppData/Local/npm-cache/_npx/90d26507e643fcc0/node_modules/@netlify/api/lib/methods/response.js:34:39)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async callMethod (file:///C:/Users/wolfy/AppData/Local/npm-cache/_npx/90d26507e643fcc0/node_modules/@netlify/api/lib/methods/index.js:26:28)
+      at async tryUpload (file:///C:/Users/wolfy/AppData/Local/npm-cache/_npx/90d26507e643fcc0/node_modules/netlify/dist/utils/deploy/upload-files.js:110:29)
+​
+  Error properties
+  {
+    name: [32m'JSONHTTPError'[39m,
+    status: [33m422[39m,
+    json: { code: [33m422[39m, message: [32m'no records matched'[39m }
+  }
+​
+  Resolved config
+  build:
+    publish: C:\Users\wolfy\.gemini\antigravity\scratch\ece-daily-news
+    publishOrigin: config
+  functionsDirectory: C:\Users\wolfy\.gemini\antigravity\scratch\ece-daily-news\netlify\functions
+  headers:
+    - for: /*
+      values:
+        Access-Control-Allow-Headers: Content-Type
+        Access-Control-Allow-Methods: GET, POST, OPTIONS
+        Access-Control-Allow-Origin: "*"
+  headersOrigin: config
+ »   Error: Error while running build
+Finished scheduled update at Mon 11/30/2026 15:53:59.91 
+============================================================ 
+Running ECE Daily News 5:00 AM IST Scheduled Update 
+Execution Time: Tue 12/01/2026 17:09:20.81 
+============================================================ 
+Bundled index.html successfully! Size: 172800 bytes (Tuesday, 01 December 2026)
+ZipArchiveHelper : The process cannot access the file 
+'C:\Users\wolfy\.gemini\antigravity\scratch\ece-daily-news\data\update_log.txt' because it is being used by another 
+process.
+At 
+C:\Windows\system32\WindowsPowerShell\v1.0\Modules\Microsoft.PowerShell.Archive\Microsoft.PowerShell.Archive.psm1:707 
+char:30
++ ... sArchived = ZipArchiveHelper $subDirFiles.ToArray() $destinationPath  ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\wolfy\...\update_log.txt:String) [Write-Error], IOException
+    + FullyQualifiedErrorId : CompressArchiveUnauthorizedAccessError,ZipArchiveHelper
+ 
+New-Object : Exception calling ".ctor" with "1" argument(s): "Stream was not readable."
+At 
+C:\Windows\system32\WindowsPowerShell\v1.0\Modules\Microsoft.PowerShell.Archive\Microsoft.PowerShell.Archive.psm1:818 
+char:38
++ ...     $srcStream = New-Object System.IO.BinaryReader $currentFileStream
++                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidOperation: (:) [New-Object], MethodInvocationException
+    + FullyQualifiedErrorId : ConstructorInvokedThrowException,Microsoft.PowerShell.Commands.NewObjectCommand
+ 
+=================================================================
+ECE Daily News Aggregator & Dynamic Multi-Edition Generator
+Execution Time: 2026-12-01 17:09:34
+=================================================================
+[1/4] Fetching real-time ECE news from Google News RSS feeds...
+      Retrieved 6 live articles.
+[2/4] Assembling balanced 16-article edition across 4 regions...
+[3/4] Running dynamic photo assignment engine (0 repeats, daily shift)...
+[4/4] Writing news.json, bundling standalone HTML, and updating zip packages...
+[SUCCESS] ECE Daily News updated at 2026-12-01T17:09:34.952656 (16 articles)
+Syncing updated edition with GitHub... 
