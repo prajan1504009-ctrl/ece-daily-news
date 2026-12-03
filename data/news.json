@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-02T17:41:31.394327",
-  "formatted_date": "Wednesday, 02 December 2026",
-  "tamil_date": "புதன்கிழமை, 2 டிசம்பர் 2026",
-  "next_scheduled_update": "2026-12-03T05:00:00",
+  "last_updated": "2026-12-03T06:22:42.381557",
+  "formatted_date": "Thursday, 03 December 2026",
+  "tamil_date": "வியாழக்கிழமை, 3 டிசம்பர் 2026",
+  "next_scheduled_update": "2026-12-04T05:00:00",
   "update_time_ist": "5:00 AM IST",
-  "edition": "Vol. 2026 • Issue 336",
+  "edition": "Vol. 2026 • Issue 337",
   "stats": {
     "total_articles": 16,
     "worldwide_count": 4,
@@ -14,82 +14,6 @@
     "live_count": 6
   },
   "articles": [
-    {
-      "id": "ece-chn-101",
-      "category": "chennai",
-      "category_label": "Chennai ECE Spotlight",
-      "category_tamil": "சென்னை ECE செய்திகள்",
-      "category_badge_color": "emerald",
-      "title": "IIT Madras ECE Department Unveils Indigenous RFIC & 6G Sub-THz Testbed at Research Park",
-      "title_tamil": "ஐஐடி மெட்ராஸ் ECE துறை: உள்நாட்டு RFIC சிப் மற்றும் 6G சப்-டெராஹெர்ட்ஸ் சோதனை தளம் தொடக்கம்!",
-      "summary": "The Department of Electrical Engineering at IIT Madras has inaugurated an end-to-end 6G sub-THz wireless testbed operating at 140 GHz to 220 GHz. Powered by indigenous Radio Frequency Integrated Circuits (RFICs) designed by IITM faculty and incubated startups, the platform achieved ultra-low-latency 80 Gbps wireless beamforming over campus links.",
-      "summary_tamil": "ஐஐடி மெட்ராஸ் எலக்ட்ரானிக்ஸ் துறை 140 GHz முதல் 220 GHz வரையிலான அதிநவீன 6G வயர்லெஸ் சோதனை மையத்தை அமைத்துள்ளது. இதில் உள்நாட்டிலேயே வடிவமைக்கப்பட்ட RFIC சில்லுகள் மூலம் வினாடிக்கு 80 Gbps வேகத்தில் கம்பியில்லா தரவு பரிமாற்றம் சாதிக்கப்பட்டுள்ளது.",
-      "tags": [
-        "6G Wireless",
-        "IIT Madras",
-        "RFIC Design",
-        "Sub-THz",
-        "Telecom Hardware"
-      ],
-      "illustration_type": "sub_thz",
-      "photo_theme": "telecom_rf_radar",
-      "key_highlights": [
-        "Indigenous BiCMOS RF transceiver operating across D-band (130-175 GHz) with phased array antennas",
-        "Supports 10x lower latency for autonomous vehicle telemetry and robotic telemedicine networks",
-        "Direct collaboration with Department of Telecommunications (DoT) and Bharat 6G Alliance",
-        "Open for testing to Indian semiconductor startups and M.Tech/Ph.D. research scholars"
-      ],
-      "key_highlights_tamil": [
-        "டி-பேண்ட் (130-175 GHz) அலைவரிசையில் செயல்படும் உள்நாட்டு BiCMOS RF டிரான்ஸ்ஸீவர் சிப்",
-        "தானியங்கி கார்கள் மற்றும் ரோபோ அறுவை சிகிச்சைக்கு 10 மடங்கு குறைந்த தாமதம் (ultra-low latency)",
-        "மத்திய தொலைத்தொடர்பு துறை மற்றும் பாரத் 6G கூட்டணியுடன் நேரடி கூட்டு",
-        "இந்திய ஸ்டார்ட்அப் நிறுவனங்கள் மற்றும் ஆராய்ச்சி மாணவர்கள் பயன்பாட்டிற்கு திறக்கப்பட்டுள்ளது"
-      ],
-      "source": "IIT Madras Research Park Bulletin",
-      "author": "Dr. V. Ramakrishnan, Wireless Microelectronics Lab",
-      "read_time": "3 min read",
-      "google_query": "IIT Madras 6G sub-THz RFIC testbed",
-      "image_url": "https://images.unsplash.com/photo-1508739773434-c26b3d09e071?auto=format&fit=crop&w=1200&q=80&daily=2026336",
-      "timestamp": "2026-12-02 17:26 IST"
-    },
-    {
-      "id": "ece-chn-102",
-      "category": "chennai",
-      "category_label": "Chennai ECE Spotlight",
-      "category_tamil": "சென்னை ECE செய்திகள்",
-      "category_badge_color": "emerald",
-      "title": "Anna University CEG ECE Lab Develops Ultra-Low-Power MEMS Sensor Array for EV Battery Diagnostics",
-      "title_tamil": "அண்ணா பல்கலைக்கழகம் CEG ECE ஆய்வகம்: மின்சார வாகன பேட்டரிகளுக்கான நுண் MEMS சென்சார் கண்டுபிடிப்பு!",
-      "summary": "ECE researchers at the College of Engineering, Guindy (CEG), Anna University, have patented an integrated micro-electro-mechanical systems (MEMS) sensor array that monitors localized thermal impedance and lithium-dendrite growth in real-time inside lithium-ion cells.",
-      "summary_tamil": "கிண்டி பொறியியல் கல்லூரி (CEG) அண்ணா பல்கலைக்கழக ECE ஆராய்ச்சியாளர்கள் லித்தியம்-அயன் பேட்டரிகளில் உருவாகும் வெப்பம் மற்றும் மின்கல சிதைவை நிகழ்நேரத்தில் கண்காணிக்கும் நுண் MEMS சென்சார் வரிசையை வடிவமைத்து காப்புரிமை பெற்றுள்ளனர்.",
-      "tags": [
-        "MEMS Sensors",
-        "Anna University",
-        "CEG Guindy",
-        "EV Electronics",
-        "Battery Diagnostics"
-      ],
-      "illustration_type": "mems",
-      "photo_theme": "sensors_mems_iot",
-      "key_highlights": [
-        "Sub-millimeter piezoresistive pressure and temperature sensors operating up to 180°C",
-        "Interfaces directly with automotive CAN-bus microcontrollers via SPI/I2C protocols",
-        "Prevents thermal runaway events up to 45 seconds before critical cell venting occurs",
-        "Selected for pilot road trials by major Chennai-based electric commercial vehicle makers"
-      ],
-      "key_highlights_tamil": [
-        "180°C வெப்பநிலை வரை துல்லியமாக செயல்படும் மில்லிமீட்டருக்கும் குறைவான நுண் அழுத்த மற்றும் வெப்ப உணர்விகள்",
-        "ஆட்டோமோட்டிவ் CAN-பஸ் கன்ட்ரோலருடன் நேரடியாக இணைந்து உடனடியாக பேட்டரியை பாதுகாக்கும் வசதி",
-        "பேட்டரி தீப்பிடிப்பதற்கு 45 வினாடிகளுக்கு முன்பே அபாயத்தை கண்டறிந்து தடுக்கும் திறன்",
-        "சென்னையைச் சேர்ந்த முன்னணி மின்சார வாகன நிறுவனங்களின் வணிக பயன்பாட்டிற்கு தேர்வு"
-      ],
-      "source": "Anna University Dept. of ECE Research Bulletin",
-      "author": "Dr. S. Meenakshi, Microelectronics Division",
-      "read_time": "3 min read",
-      "google_query": "Anna University CEG MEMS sensor array EV battery",
-      "image_url": "https://images.unsplash.com/photo-1581092795360-fd1ca04f0952?auto=format&fit=crop&w=1200&q=80&daily=2026336",
-      "timestamp": "2026-12-02 17:11 IST"
-    },
     {
       "id": "ece-chn-103",
       "category": "chennai",
@@ -125,8 +49,8 @@
       "author": "K. Balachander, Embedded AI Systems Architect",
       "read_time": "4 min read",
       "google_query": "IIT Madras neuromorphic AI edge processor Veda",
-      "image_url": "https://images.unsplash.com/photo-1555680202-c86f0e12f086?auto=format&fit=crop&w=1200&q=80&daily=2026336",
-      "timestamp": "2026-12-02 16:56 IST"
+      "image_url": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80&daily=2026337",
+      "timestamp": "2026-12-03 06:07 IST"
     },
     {
       "id": "ece-chn-104",
@@ -163,8 +87,84 @@
       "author": "Dr. R. Gomathi, Integrated Optics Laboratory",
       "read_time": "3 min read",
       "google_query": "Anna University CEG silicon photonics modulator 100Gbps",
-      "image_url": "https://images.unsplash.com/photo-1509228468518-180dd4864904?auto=format&fit=crop&w=1200&q=80&daily=2026336",
-      "timestamp": "2026-12-02 16:41 IST"
+      "image_url": "https://images.unsplash.com/photo-1579546929518-9e396f3cc809?auto=format&fit=crop&w=1200&q=80&daily=2026337",
+      "timestamp": "2026-12-03 05:52 IST"
+    },
+    {
+      "id": "ece-chn-105",
+      "category": "chennai",
+      "category_label": "Chennai ECE Spotlight",
+      "category_tamil": "சென்னை ECE செய்திகள்",
+      "category_badge_color": "emerald",
+      "title": "IIT Madras Discovery Campus Inaugurates Hyperscale RF & EMC Anechoic Chamber",
+      "title_tamil": "ஐஐடி மெட்ராஸ் டிஸ்கவரி வளாகம்: அதிநவீன ரேடியோ அலைவீச்சு மற்றும் மின்காந்த இரைச்சல் சோதனை அறை திறப்பு!",
+      "summary": "IIT Madras has operationalized India's largest academic electromagnetic compatibility (EMC) and radio frequency (RF) full-anechoic test facility at its Thaiyur Discovery Campus. The chamber enables precision testing from 10 MHz to 110 GHz for 5G/6G antennas and satellite radar payloads.",
+      "summary_tamil": "ஐஐடி மெட்ராஸ் தையூர் டிஸ்கவரி வளாகத்தில் 10 MHz முதல் 110 GHz வரையிலான ரேடியோ மற்றும் செயற்கைக்கோள் ஆண்டெனாக்களை பரிசோதிக்கும் இந்தியாவின் மிகப்பெரிய மின்காந்த இரைச்சல் இல்லா சோதனை அறையை அமைத்துள்ளது.",
+      "tags": [
+        "Anechoic Chamber",
+        "IIT Madras",
+        "Discovery Campus",
+        "EMC Testing",
+        "Antenna Arrays"
+      ],
+      "illustration_type": "sub_thz",
+      "photo_theme": "telecom_rf_radar",
+      "key_highlights": [
+        "Shielding effectiveness exceeding 120 dB from 100 kHz through 40 GHz millimeter-wave bands",
+        "Equipped with spherical near-field antenna scanning robotic gantry for 3D radiation pattern mapping",
+        "Accelerates certification for Tamil Nadu electronics manufacturers and defense avionics startups",
+        "Calibrated for space-bound microwave payloads and autonomous vehicle radar sensors"
+      ],
+      "key_highlights_tamil": [
+        "120 dB மின்காந்த கவச பாதுகாப்புடன் வெளிப்புற சிக்னல் குறுக்கீடுகள் முற்றிலும் இல்லாத அறை",
+        "முப்பரிமாண ரேடியேஷன் அமைப்பை துல்லியமாக அளவிடும் தானியங்கி ரோபோடிக் ஸ்கேனர்",
+        "தமிழ்நாடு எலக்ட்ரானிக்ஸ் மற்றும் விண்வெளி நிறுவனங்களின் தயாரிப்பு தரச்சான்றிதழை விரைவுபடுத்தும்",
+        "செயற்கைக்கோள் ரேடார் மற்றும் தானியங்கி கார் சென்சார்களுக்கான உலகத்தர சான்றிதழ் வசதி"
+      ],
+      "source": "IIT Madras Center for Industrial Consultancy & Sponsored Research",
+      "author": "Prof. T. Sundararajan, RF & Microwave Systems Group",
+      "read_time": "3 min read",
+      "google_query": "IIT Madras Discovery Campus EMC RF anechoic chamber",
+      "image_url": "https://images.unsplash.com/photo-1506703719100-a0f3a48c0f86?auto=format&fit=crop&w=1200&q=80&daily=2026337",
+      "timestamp": "2026-12-03 05:37 IST"
+    },
+    {
+      "id": "ece-chn-106",
+      "category": "chennai",
+      "category_label": "Chennai ECE Spotlight",
+      "category_tamil": "சென்னை ECE செய்திகள்",
+      "category_badge_color": "emerald",
+      "title": "CEG Guindy Robotics Lab Deploys Vision-Guided Automated Micro-Assembly Arm for SMD 01005",
+      "title_tamil": "கிண்டி CEG ரோபாட்டிக்ஸ் ஆய்வகம்: 01005 நுண் மின்னணு உதிரிபாகங்களை துல்லியமாக பொருத்தும் அதிவேக ரோபோ!",
+      "summary": "The Robotics and Automation wing at CEG Guindy has built a 6-axis closed-loop automated micro-assembly robotic arm capable of placing sub-millimeter 01005 passive electronic components with 3-micron accuracy at 12,000 components per hour.",
+      "summary_tamil": "அண்ணா பல்கலைக்கழக CEG ரோபாட்டிக்ஸ் குழு, வெறும் 0.4 மிமீ அளவு கொண்ட மைக்ரோ எலக்ட்ரானிக்ஸ் பாகங்களை மணிக்கு 12,000 என்ற வேகத்தில் 3 மைக்ரான் துல்லியத்துடன் பொருத்தும் அதிநவீன ரோபோடிக் கையை உருவாக்கியுள்ளது.",
+      "tags": [
+        "Robotics Assembly",
+        "CEG Guindy",
+        "SMD 01005",
+        "Computer Vision",
+        "Electronics Manufacturing"
+      ],
+      "illustration_type": "smt",
+      "photo_theme": "robotics_automation",
+      "key_highlights": [
+        "Sub-micron laser triangulation sensor paired with dual telecentric industrial cameras",
+        "Achieves 99.98% first-pass pick-and-place yield on ultra-dense flexible printed circuits (FPCs)",
+        "Developed entirely with open-source ROS2 and indigenous servo driver boards",
+        "Transferred to Sriperumbudur electronics contract manufacturing lines for pilot validation"
+      ],
+      "key_highlights_tamil": [
+        "இரட்டை இண்டஸ்ட்ரியல் கேமரா மற்றும் லேசர் வழிகாட்டல் மூலம் நுண்ணிய பாகங்களை கண்டறியும் திறன்",
+        "பிளெக்சிபிள் சர்க்யூட் போர்டுகளில் 99.98% பிழையற்ற பொருத்தலை உறுதிசெய்கிறது",
+        "முழுக்க முழுக்க ROS2 மென்பொருள் மற்றும் உள்நாட்டு சர்வோ கன்ட்ரோலர்கள் கொண்டு உருவாக்கம்",
+        "ஸ்ரீபெரும்புதூர் மின்னணு உற்பத்தி ஆலைகளில் சோதனை பயன்பாட்டிற்கு வழங்கப்பட்டுள்ளது"
+      ],
+      "source": "CEG Automation & Robotics Research Consortium",
+      "author": "Dr. K. Arulmurugan, Precision Manufacturing Lab",
+      "read_time": "3 min read",
+      "google_query": "CEG Guindy robotics micro-assembly SMD 01005",
+      "image_url": "https://images.unsplash.com/photo-1573164574572-cb89e39749b4?auto=format&fit=crop&w=1200&q=80&daily=2026337",
+      "timestamp": "2026-12-03 05:22 IST"
     },
     {
       "id": "ece-live-3",
@@ -202,8 +202,8 @@
       "author": "The Indian Express Technology Desk",
       "read_time": "2 min read",
       "google_query": "Tamil Nadu tightened grip on women-led electronics manufacturing in FY25",
-      "image_url": "https://images.unsplash.com/photo-1588508065123-287b28e013da?auto=format&fit=crop&w=1200&q=80&daily=2026336",
-      "timestamp": "2026-12-02 16:11 IST"
+      "image_url": "https://images.unsplash.com/photo-1563986768494-4dee2763ff3f?auto=format&fit=crop&w=1200&q=80&daily=2026337",
+      "timestamp": "2026-12-03 04:52 IST"
     },
     {
       "id": "ece-live-4",
@@ -212,113 +212,113 @@
       "category_label": "Tamil Nadu ECE Horizon",
       "category_tamil": "தமிழ்நாடு ECE செய்திகள்",
       "category_badge_color": "cyan",
-      "title": "Tamil Nadu contributes $20 billion to India’s electronics exports in FY26: TANSIM CEO",
-      "title_tamil": "நேரலை செய்தி: Tamil Nadu contributes $20 billion to India’s electronics exports in FY26: TANSIM CEO",
-      "summary": "Live industry dispatch via electronics.economictimes.indiatimes.com: Tamil Nadu contributes $20 billion to India’s electronics exports in FY26: TANSIM CEO. Real-time coverage on ongoing electronics supply chain shifts, semiconductor manufacturing developments, and hardware research.",
-      "summary_tamil": "electronics.economictimes.indiatimes.com நேரலை செய்தி அறிக்கை: Tamil Nadu contributes $20 billion to India’s electronics exports in FY26: TANSIM CEO. மின்னணு உற்பத்தி, செமிகண்டக்டர் தொழில்நுட்பம் மற்றும் வன்பொருள் வடிவமைப்பு குறித்த உடனடி தகவல்.",
+      "title": "Centre approves two electronics manufacturing clusters worth 1,012 crore rupees in Tamil Nadu",
+      "title_tamil": "நேரலை செய்தி: Centre approves two electronics manufacturing clusters worth 1,012 crore rupees in Tamil Nadu",
+      "summary": "Live industry dispatch via News On AIR: Centre approves two electronics manufacturing clusters worth 1,012 crore rupees in Tamil Nadu. Real-time coverage on ongoing electronics supply chain shifts, semiconductor manufacturing developments, and hardware research.",
+      "summary_tamil": "News On AIR நேரலை செய்தி அறிக்கை: Centre approves two electronics manufacturing clusters worth 1,012 crore rupees in Tamil Nadu. மின்னணு உற்பத்தி, செமிகண்டக்டர் தொழில்நுட்பம் மற்றும் வன்பொருள் வடிவமைப்பு குறித்த உடனடி தகவல்.",
       "tags": [
         "Live Breaking",
         "Semiconductor News",
-        "electronics.economictimes.indiatimes.com",
+        "News On AIR",
         "Industry Update"
       ],
       "illustration_type": "telecom",
       "photo_theme": "smt_pcb_assembly",
       "key_highlights": [
-        "Reported directly by electronics.economictimes.indiatimes.com on Thu, 05 Nov 2026",
+        "Reported directly by News On AIR on Thu, 23 Jul 2026",
         "Critical update impacting global and national electronics engineering pipelines",
         "Direct verification and tracking available via live Google News feed",
         "Archived into ECE Daily News real-time research register"
       ],
       "key_highlights_tamil": [
-        "electronics.economictimes.indiatimes.com ஊடகம் மூலம் நேரடியாக உறுதிப்படுத்தப்பட்ட செய்தி",
+        "News On AIR ஊடகம் மூலம் நேரடியாக உறுதிப்படுத்தப்பட்ட செய்தி",
         "மின்னணு பொறியியல் மற்றும் செமிகண்டக்டர் துறையில் முக்கிய தாக்கம்",
         "கூகுள் நியூஸ் நேரலை வழியாக முழுமையான கட்டுரையை படிக்கலாம்",
         "தினசரி ECE செய்திகள் காப்பகத்தில் பதிவு செய்யப்பட்டது"
       ],
-      "source": "electronics.economictimes.indiatimes.com (Live News)",
-      "live_link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQNG5nd1p3UHBPZVhvd2lGZE9ZNmlHcEwwU3FfNVRDcjFNWkUyczNJR09ySnNyNmVWQ2JvWjViVS1vRHZic3dCd1VwUEVxem1vN2w3cFNxelI0U0ZoZGN0MTI0elN1R2pRU0wwM0NBb3hYLW1hVy1NaFd6NTNoNGVMMk1YdGFGdnc4NmlhUENBWDN4c0didENwdU1TWHBDdTFvZ3FiRldueVhSTzdLWkh6ODZ0dHdhTFFlNmlVdXVWQU1LRTdRY3h4UzNxeU9mV0g2ZmRIM2NnYVFQN1dRNTZkV21jNEhIelZuTF8ybmlpRWhMNmEzNE96RkxB0gH_AUFVX3lxTE4tRnVhOF9EcnZSQjM3cEQtQkszYXg1Q2hXTXlVdEg2ZVo1RFFSc242UTNGdV9VRXRFaEJpSWRKY1hxMUNqU0o1cXdod2RfYjZKXzRHX0ZzNWlfMUhPSUVXTkEycGx4WXJ2Sl9wblZYNi1SdlRRSmN5QVJpNVp1M00zRVJrUl9WOVBHZThPdDB4cERTMlA0cmstc1pqUll2QUJ1WjlSZ3k5cmpJTExzeFF5dmZpWmI1bVNsVXpKcWt2d25ReHdIcjRMWXNxMDRteEZ2VGJwTnNtVE5jUnBHbHNLUXhyaE9DMjhpY01sR0lEdnVyejItRDkxV1pYSUd3OA?oc=5",
-      "author": "electronics.economictimes.indiatimes.com Technology Desk",
+      "source": "News On AIR (Live News)",
+      "live_link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcHBVQ25qd29qV0NiTUV5S0FpZ0RaTUFZaG9TcXNiemdOMUhxLWV2TFAzVm9OOU1pTVBXVElJZWhxUXVMNDBzbnZSTjRzVTFLWWc1U2pDaW9oS1JEMnJ5QVM3UFR4RmVMQVA2ODJ2Ym9KSEpyamV0LWJRUVVXQXA1bHIzbjJsRjdORlFWMFpiazBlVlZEUVU3NVdaSWlxRnNvR2NtUHBpM0ZTdU4yQkFGMnZ5Sy1YOWZxSUE?oc=5",
+      "author": "News On AIR Technology Desk",
       "read_time": "2 min read",
-      "google_query": "Tamil Nadu contributes $20 billion to India’s electronics exports in FY26: TANSIM CEO",
-      "image_url": "https://images.unsplash.com/photo-1517420704952-d9f39e95b43e?auto=format&fit=crop&w=1200&q=80&daily=2026336",
-      "timestamp": "2026-12-02 15:41 IST"
+      "google_query": "Centre approves two electronics manufacturing clusters worth 1,012 crore rupees in Tamil Nadu",
+      "image_url": "https://images.unsplash.com/photo-1607604276583-eef5d076aa5f?auto=format&fit=crop&w=1200&q=80&daily=2026337",
+      "timestamp": "2026-12-03 04:22 IST"
     },
     {
-      "id": "ece-tn-101",
+      "id": "ece-tn-103",
       "category": "tamilnadu",
       "category_label": "Tamil Nadu ECE Horizon",
       "category_tamil": "தமிழ்நாடு ECE செய்திகள்",
       "category_badge_color": "cyan",
-      "title": "Foxconn & Bharat FIH Expand Hosur-Sriperumbudur Hub with Next-Gen High-Density Telecom SMT Lines",
-      "title_tamil": "பாக்ஸ்கான் & பாரத் FIH: ஓசூர்-ஸ்ரீபெரும்புதூரில் அதிநவீன டெலிகாம் எலக்ட்ரானிக்ஸ் தயாரிப்பு விரிவாக்கம்!",
-      "summary": "Expanding Tamil Nadu's hardware leadership, Foxconn subsidiary Bharat FIH has deployed 14 high-precision Surface Mount Technology (SMT) automated lines in Hosur and Sriperumbudur, dedicated to assembling 5G enterprise routers, satellite user terminals, and high-frequency RF printed circuit board assemblies (PCBAs).",
-      "summary_tamil": "தமிழ்நாட்டின் மின்னணு உற்பத்தியை அடுத்த கட்டத்திற்கு கொண்டு செல்லும் வகையில், பாக்ஸ்கான் நிறுவனம் ஓசூர் மற்றும் ஸ்ரீபெரும்புதூரில் 14 தானியங்கி SMT உற்பத்தி வரிகளை அமைத்து, 5G ரூட்டர்கள் மற்றும் செயற்கைக்கோள் தகவல் தொடர்பு சாதனங்களை தயாரிக்கத் தொடங்கியுள்ளது.",
+      "title": "Foxconn Sriperumbudur Deploys 8K Automated Optical Inspection for High-Density PCBAs",
+      "title_tamil": "பாக்ஸ்கான் ஸ்ரீபெரும்புதூர்: அதிநவீன 8K செயற்கை நுண்ணறிவு கேமராக்கள் மூலம் சர்க்யூட் போர்டு தர பரிசோதனை!",
+      "summary": "Foxconn's mega assembly complex in Sriperumbudur has integrated 8K 3D Automated Optical Inspection (AOI) machines driven by edge AI models. The system inspects over 2.4 million solder joints per hour on multi-layer smartphone and server motherboards.",
+      "summary_tamil": "ஸ்ரீபெரும்புதூரில் உள்ள பாக்ஸ்கான் மெகா தொழிற்சாலை, செயற்கை நுண்ணறிவுடன் கூடிய 8K முப்பரிமாண கேமராக்கள் மூலம் மணிக்கு 24 லட்சம் சால்டரிங் புள்ளிகளை துல்லியமாக பரிசோதிக்கும் ஆட்டோமேஷன் முறையை அறிமுகப்படுத்தியுள்ளது.",
       "tags": [
-        "Electronics Manufacturing",
-        "Hosur Hub",
-        "SMT Technology",
-        "PCBA",
-        "Tamil Nadu EMS"
+        "Automated Optical Inspection",
+        "Foxconn",
+        "Sriperumbudur",
+        "AI Vision",
+        "Quality Engineering"
       ],
       "illustration_type": "smt",
       "photo_theme": "smt_pcb_assembly",
       "key_highlights": [
-        "Supports ultra-fine 01005 passives and 0.3mm micro-BGA semiconductor placement accuracy",
-        "Creates over 2,500 core ECE manufacturing and automated optical inspection (AOI) engineering roles",
-        "Certified for aerospace and ruggedized industrial IoT communication modules",
-        "Fully integrated with Tamil Nadu's dedicated Electronics & Hardware Manufacturing Policy 2025"
+        "Detects micro-bridging, tombstoning, and void defects down to 2.5 microns in real time",
+        "Reduces manual reinspection overhead by 82% while elevating first-pass quality yield to 99.85%",
+        "Employs real-time statistical process control (SPC) fed directly into SMT solder paste printers",
+        "Provides internship and upskilling training for over 400 Anna University engineering graduates"
       ],
       "key_highlights_tamil": [
-        "0.3 மிமீ அளவு கொண்ட நுண்ணிய மைக்ரோ-BGA சிப்புகளை துல்லியமாக பொருத்தும் அதிநவீன தொழில்நுட்பம்",
-        "2,500-க்கும் மேற்பட்ட ECE பட்டதாரிகளுக்கு ஆட்டோமேஷன் மற்றும் உற்பத்தி துறையில் வேலைவாய்ப்பு",
-        "விண்வெளி மற்றும் தொழில் துறைக்கான தகவல் தொடர்பு கருவிகளை தயாரிக்கும் தகுதி",
-        "தமிழ்நாடு எலக்ட்ரானிக்ஸ் கொள்கையின் கீழ் அதிவேக ஒற்றைச்சாளர அனுமதி பெற்றது"
+        "2.5 மைக்ரான் அளவிலான நுண்ணிய சால்டரிங் பிழைகளையும் கணப்பொழுதில் கண்டறியும் AI கேமரா",
+        "மனித தவறுகளை 82% குறைத்து, முதல் முயற்சியிலேயே 99.85% துல்லியமான தரத்தை உறுதிசெய்கிறது",
+        "உற்பத்தி இயந்திரங்களுடன் நேரடியாக இணைந்து பிழைகளை தானாகவே சரிசெய்துகொள்ளும் வசதி",
+        "400-க்கும் மேற்பட்ட அண்ணா பல்கலைக்கழக பொறியியல் மாணவர்களுக்கு நவீன தொழிற்பயிற்சி"
       ],
-      "source": "Tamil Nadu Guidance Bureau & Industry Directorate",
-      "author": "Manufacturing & EMS Bureau",
+      "source": "Manufacturing Quality Review & Foxconn Operations Bulletin",
+      "author": "Automated Quality Systems Division",
       "read_time": "3 min read",
-      "google_query": "Foxconn Bharat FIH Hosur Sriperumbudur SMT expansion",
-      "image_url": "https://images.unsplash.com/photo-1563986768494-4dee2763ff3f?auto=format&fit=crop&w=1200&q=80&daily=2026336",
-      "timestamp": "2026-12-02 15:11 IST"
+      "google_query": "Foxconn Sriperumbudur 8K AOI automated optical inspection",
+      "image_url": "https://images.unsplash.com/photo-1563770660941-20978e870e26?auto=format&fit=crop&w=1200&q=80&daily=2026337",
+      "timestamp": "2026-12-03 03:52 IST"
     },
     {
-      "id": "ece-tn-102",
+      "id": "ece-tn-104",
       "category": "tamilnadu",
       "category_label": "Tamil Nadu ECE Horizon",
       "category_tamil": "தமிழ்நாடு ECE செய்திகள்",
       "category_badge_color": "cyan",
-      "title": "Tamil Nadu Semiconductor Mission Approves ₹180-Cr Advanced OSAT & Packaging R&D Center",
-      "title_tamil": "தமிழ்நாடு செமிகண்டக்டர் மிஷன்: ரூ.180 கோடியில் மேம்பட்ட சிப் பேக்கேஜிங் மற்றும் OSAT மையம் அனுமதி!",
-      "summary": "The Tamil Nadu Semiconductor Mission (TNSM) has sanctioned ₹180 crore to establish an open-access outsourced semiconductor assembly and test (OSAT) prototyping facility along the Oragadam hardware corridor, bridging university chip designs with volume foundry packaging.",
-      "summary_tamil": "தமிழ்நாடு செமிகண்டக்டர் மிஷன் ஒரகடம் தொழிற்பேட்டையில் ரூ.180 கோடி மதிப்பீட்டில் அதிநவீன சிப் பேக்கேஜிங் மற்றும் பரிசோதனை மையத்தை (OSAT) அமைக்க ஒப்புதல் அளித்துள்ளது. இது தமிழக கல்லூரி மாணவர்களின் சிப் வடிவமைப்புகளை நடைமுறைக்கு கொண்டுவரும்.",
+      "title": "Coimbatore Industrial Corridor Inks MoU for ₹350-Crore Silicon Carbide (SiC) Power Fab",
+      "title_tamil": "கோவை தொழில் மண்டலம்: ரூ.350 கோடியில் சிலிக்கான் கார்பைடு (SiC) பவர் செமிகண்டக்டர் ஆலை ஒப்பந்தம்!",
+      "summary": "The Coimbatore District Small Industries Association (CODISSIA) and a UK-headquartered power electronics consortium have finalized an MoU to establish a 150mm/200mm Silicon Carbide (SiC) epitaxy and power MOSFET fabrication unit near Sulur.",
+      "summary_tamil": "கோயம்புத்தூர் கொடிசியா (CODISSIA) அமைப்பு மற்றும் சர்வதேச பவர் எலக்ட்ரானிக்ஸ் கூட்டமைப்பு இணைந்து சூலூர் அருகே ரூ.350 கோடியில் சிலிக்கான் கார்பைடு (SiC) மைக்ரோசிப் உற்பத்தி ஆலையை அமைக்க வரலாற்று ஒப்பந்தம் செய்துள்ளன.",
       "tags": [
-        "OSAT Hub",
-        "Semiconductor Mission",
-        "Chip Packaging",
-        "Oragadam Corridor",
-        "Tamil Nadu Tech"
+        "Silicon Carbide",
+        "Power Semiconductor",
+        "Coimbatore Fab",
+        "MOSFET",
+        "Industrial Hub"
       ],
-      "illustration_type": "packaging",
+      "illustration_type": "cleanroom",
       "photo_theme": "cleanroom_lithography",
       "key_highlights": [
-        "Enables flip-chip BGA, wafer-level chip scale packaging (WLCSP), and 2.5D glass interposer assembly",
-        "Reduces prototype turnaround time for domestic fabless startups from 22 weeks to under 4 weeks",
-        "State-of-the-art cleanroom (Class 100 / ISO 5) with automated pick-and-place wire bonders",
-        "Tripartite governance between state government, IIT Madras, and international OSAT leaders"
+        "Targets high-efficiency 650V to 1700V SiC MOSFETs for electric vehicle inverters and railway traction",
+        "Phase-1 capacity planned for 25,000 six-inch wafers per year scaling to eight-inch lines",
+        "Includes dedicated advanced wafer dicing, probe testing, and ceramic DBC substrate packaging",
+        "Supported by subsidized power tariffs and capital subsidies from Tamil Nadu SIPCOT"
       ],
       "key_highlights_tamil": [
-        "பிளிப்-சிப் BGA மற்றும் 2.5D கிளாஸ் இன்டர்போசர் போன்ற உலகத்தரம் வாய்ந்த பேக்கேஜிங் வசதிகள்",
-        "இந்திய ஸ்டார்ட்அப்கள் தங்கள் சிப்புகளை தயாரித்து சோதிக்கும் காலத்தை 22 வாரங்களிலிருந்து 4 வாரங்களாக குறைக்கும்",
-        "அதிதூய ஐஎஸ்ஓ-5 (ISO 5) தரநிலைகளுடன் கூடிய கிளீன்ரூம் மற்றும் தானியங்கி ஒயர்-பாண்டிங் கருவிகள்",
-        "தமிழக அரசு, ஐஐடி மெட்ராஸ் மற்றும் சர்வதேச குறைக்கடத்தி நிறுவனங்களின் கூட்டு நிர்வாகம்"
+        "மின்சார கார்கள் மற்றும் ரயில்வே இன்ஜின்களுக்கு தேவையான 650V - 1700V அதீத திறன் கொண்ட MOSFET சிப்புகள்",
+        "முதற்கட்டமாக ஆண்டுக்கு 25,000 சிலிக்கான் கார்பைடு வேஃபர்களை உற்பத்தி செய்யும் இமாலய திட்டம்",
+        "சிப் வெட்டுதல், சோதனை மற்றும் பீங்கான் அடி மூலக்கூறு பேக்கேஜிங் அனைத்தும் ஒரே வளாகத்தில்",
+        "தமிழக அரசு மற்றும் சிப்காட் நிறுவனத்தின் முழுமையான மின்சார மானியம் மற்றும் முதலீட்டு உதவி"
       ],
-      "source": "State Semiconductor Policy Secretariat, Chennai",
-      "author": "Dr. C. Venkatesan, TNSM Technical Committee",
+      "source": "CODISSIA Industrial Tech Release & TN SIPCOT",
+      "author": "Power Semiconductor Working Committee",
       "read_time": "4 min read",
-      "google_query": "Tamil Nadu Semiconductor Mission OSAT packaging Oragadam",
-      "image_url": "https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=1200&q=80&daily=2026336",
-      "timestamp": "2026-12-02 14:41 IST"
+      "google_query": "Coimbatore Silicon Carbide SiC power fab Sulur MoU",
+      "image_url": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80&daily=2026337",
+      "timestamp": "2026-12-03 03:22 IST"
     },
     {
       "id": "ece-live-1",
@@ -327,37 +327,37 @@
       "category_label": "India Semiconductor & ECE",
       "category_tamil": "இந்திய செமிகண்டக்டர் & ECE",
       "category_badge_color": "amber",
-      "title": "How India is building its semiconductor ecosystem: From electronics manufacturing to Semicon 2.0",
-      "title_tamil": "நேரலை செய்தி: How India is building its semiconductor ecosystem: From electronics manufacturing to Semicon 2.0",
-      "summary": "Live industry dispatch via DD News: How India is building its semiconductor ecosystem: From electronics manufacturing to Semicon 2.0. Real-time coverage on ongoing electronics supply chain shifts, semiconductor manufacturing developments, and hardware research.",
-      "summary_tamil": "DD News நேரலை செய்தி அறிக்கை: How India is building its semiconductor ecosystem: From electronics manufacturing to Semicon 2.0. மின்னணு உற்பத்தி, செமிகண்டக்டர் தொழில்நுட்பம் மற்றும் வன்பொருள் வடிவமைப்பு குறித்த உடனடி தகவல்.",
+      "title": "Late to silicon age, India faces long climb to chip independenc",
+      "title_tamil": "நேரலை செய்தி: Late to silicon age, India faces long climb to chip independenc",
+      "summary": "Live industry dispatch via The Hindu: Late to silicon age, India faces long climb to chip independenc. Real-time coverage on ongoing electronics supply chain shifts, semiconductor manufacturing developments, and hardware research.",
+      "summary_tamil": "The Hindu நேரலை செய்தி அறிக்கை: Late to silicon age, India faces long climb to chip independenc. மின்னணு உற்பத்தி, செமிகண்டக்டர் தொழில்நுட்பம் மற்றும் வன்பொருள் வடிவமைப்பு குறித்த உடனடி தகவல்.",
       "tags": [
         "Live Breaking",
         "Semiconductor News",
-        "DD News",
+        "The Hindu",
         "Industry Update"
       ],
       "illustration_type": "cleanroom",
       "photo_theme": "cleanroom_lithography",
       "key_highlights": [
-        "Reported directly by DD News on Tue, 01 Dec 2026",
+        "Reported directly by The Hindu on Mon, 30 Nov 2026",
         "Critical update impacting global and national electronics engineering pipelines",
         "Direct verification and tracking available via live Google News feed",
         "Archived into ECE Daily News real-time research register"
       ],
       "key_highlights_tamil": [
-        "DD News ஊடகம் மூலம் நேரடியாக உறுதிப்படுத்தப்பட்ட செய்தி",
+        "The Hindu ஊடகம் மூலம் நேரடியாக உறுதிப்படுத்தப்பட்ட செய்தி",
         "மின்னணு பொறியியல் மற்றும் செமிகண்டக்டர் துறையில் முக்கிய தாக்கம்",
         "கூகுள் நியூஸ் நேரலை வழியாக முழுமையான கட்டுரையை படிக்கலாம்",
         "தினசரி ECE செய்திகள் காப்பகத்தில் பதிவு செய்யப்பட்டது"
       ],
-      "source": "DD News (Live News)",
-      "live_link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRl9aMURkdm1SS0ZESnJqbFBfX0RtaFFHRHprd1pmdmdyMTExbXhmako5ejhBSWRhbmJ3YmxZUWxlZEpoSDZqVVJkaEt3c3RTWEMzMjNRUHZKZDgtUFVkLWstb2ZPUE5BRkhXa3NZeTFadkRUcFdPZVp6VkRvMFA5M3N4bGJKbFZObC1TcXNGekdLSU9TcWV2Rk9wMVQ0WHFWU29Rc0tLNWR6cVMweEFkYUxsMnhyRkFzM1NNN1hR?oc=5",
-      "author": "DD News Technology Desk",
+      "source": "The Hindu (Live News)",
+      "live_link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSWRxeHlUNEpQN0psWmtGVEJDOElxNzU0SUd5Yy1mckZ2YXYtYnZHbURCNEJIaHRxOWgtaGNJTkl0TTJHbWVLcjZRcmM1TDR5RFlNZEltSWVRLUJzUUZQeHhWT0ZTbFZQMk5RdjB6Umo5MWVoaGluaDVqMDFMYkZkY2Rma01FWjRqVzl3WEVINjRTQkMtYlQwSnRLcVQ1eFQ3SVNqTXpUX051OFVPZURiZ2lvX05XZ3pFb2hGUURHVmh1QdIByAFBVV95cUxQcVVrOVBWU3AtWExsMnNfVElKcEZ4OHhKTm0xSjNzMXcwd1dyRUJlVmpKakliNHh1bXZGNnhCaGxUaVhPSWdkaU96NmQzMjBCOXNpOXV1Y2xjdFVaLUx5OFhla3duSUx5V2cxV0o2YWxpX05iN0Z2TUU4RDRfTFVhTFBBVUFnRXFQQXRDQUZqX2FqZURUUVpsQTh5RnVuSm1NVTVJc1RaeDRwVm5YdzdFSTN4QThNTFZHRHhHSW93bDZqTGo2Q29KZw?oc=5",
+      "author": "The Hindu Technology Desk",
       "read_time": "2 min read",
-      "google_query": "How India is building its semiconductor ecosystem: From electronics manufacturing to Semicon 2.0",
-      "image_url": "https://images.unsplash.com/photo-1581091226033-d5c48150dbaa?auto=format&fit=crop&w=1200&q=80&daily=2026336",
-      "timestamp": "2026-12-02 14:11 IST"
+      "google_query": "Late to silicon age, India faces long climb to chip independenc",
+      "image_url": "https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=1200&q=80&daily=2026337",
+      "timestamp": "2026-12-03 02:52 IST"
     },
     {
       "id": "ece-live-2",
@@ -366,113 +366,113 @@
       "category_label": "India Semiconductor & ECE",
       "category_tamil": "இந்திய செமிகண்டக்டர் & ECE",
       "category_badge_color": "amber",
-      "title": "Press Note Details: Press Information Bureau",
-      "title_tamil": "நேரலை செய்தி: Press Note Details: Press Information Bureau",
-      "summary": "Live industry dispatch via pib.gov.in: Press Note Details: Press Information Bureau. Real-time coverage on ongoing electronics supply chain shifts, semiconductor manufacturing developments, and hardware research.",
-      "summary_tamil": "pib.gov.in நேரலை செய்தி அறிக்கை: Press Note Details: Press Information Bureau. மின்னணு உற்பத்தி, செமிகண்டக்டர் தொழில்நுட்பம் மற்றும் வன்பொருள் வடிவமைப்பு குறித்த உடனடி தகவல்.",
+      "title": "Shivtek Spechemi Invests INR 120 Crore in Gujarat to Enter India's Semiconductor Chemicals Market",
+      "title_tamil": "நேரலை செய்தி: Shivtek Spechemi Invests INR 120 Crore in Gujarat to Enter India's Semiconductor Chemicals Market",
+      "summary": "Live industry dispatch via ChemAnalyst: Shivtek Spechemi Invests INR 120 Crore in Gujarat to Enter India's Semiconductor Chemicals Market. Real-time coverage on ongoing electronics supply chain shifts, semiconductor manufacturing developments, and hardware research.",
+      "summary_tamil": "ChemAnalyst நேரலை செய்தி அறிக்கை: Shivtek Spechemi Invests INR 120 Crore in Gujarat to Enter India's Semiconductor Chemicals Market. மின்னணு உற்பத்தி, செமிகண்டக்டர் தொழில்நுட்பம் மற்றும் வன்பொருள் வடிவமைப்பு குறித்த உடனடி தகவல்.",
       "tags": [
         "Live Breaking",
         "Semiconductor News",
-        "pib.gov.in",
+        "ChemAnalyst",
         "Industry Update"
       ],
       "illustration_type": "cleanroom",
       "photo_theme": "cleanroom_lithography",
       "key_highlights": [
-        "Reported directly by pib.gov.in on Tue, 01 Dec 2026",
+        "Reported directly by ChemAnalyst on Wed, 02 Dec 2026",
         "Critical update impacting global and national electronics engineering pipelines",
         "Direct verification and tracking available via live Google News feed",
         "Archived into ECE Daily News real-time research register"
       ],
       "key_highlights_tamil": [
-        "pib.gov.in ஊடகம் மூலம் நேரடியாக உறுதிப்படுத்தப்பட்ட செய்தி",
+        "ChemAnalyst ஊடகம் மூலம் நேரடியாக உறுதிப்படுத்தப்பட்ட செய்தி",
         "மின்னணு பொறியியல் மற்றும் செமிகண்டக்டர் துறையில் முக்கிய தாக்கம்",
         "கூகுள் நியூஸ் நேரலை வழியாக முழுமையான கட்டுரையை படிக்கலாம்",
         "தினசரி ECE செய்திகள் காப்பகத்தில் பதிவு செய்யப்பட்டது"
       ],
-      "source": "pib.gov.in (Live News)",
-      "live_link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWkVTcWt2UVFKLVZlakpBNU13STR0S2VlVEFfNTVXYkZSRjhNWEYwMDhIRlFTRkZ0TWVNdXlrNzFHMFZ3TUh3REJCem5yZkZCMXhzYmJvZ2xadU44S0xhenh2YU55bUZwaXJEOF9iRzJPU0R5OFdCZ284d1NJaXVudjBqYmo0dw?oc=5",
-      "author": "pib.gov.in Technology Desk",
+      "source": "ChemAnalyst (Live News)",
+      "live_link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQ25RR2ZXTUN0cVd3ZkZiNHc4T091cTNnel9WTjY1dXN2WkxkMUIybV96b3liT0JkeUNfLVYtc2lTOWlRYlh2MjFVbkU2RnRHVXk2aldxc21VMDBxbHVwRk9Ua3hhWWVqWXpyNkp5SW00clowdWpzNkpNU3ZSLVNic1J6TkptOTFraWZ0SkpMckRnQ05NUWp2UmxreHhXdTRVSS1IWktTQzVZUUJ3OFRjLWhValRnbG1I?oc=5",
+      "author": "ChemAnalyst Technology Desk",
       "read_time": "2 min read",
-      "google_query": "Press Note Details: Press Information Bureau",
-      "image_url": "https://images.unsplash.com/photo-1581092334651-ddf26d9a09d0?auto=format&fit=crop&w=1200&q=80&daily=2026336",
-      "timestamp": "2026-12-02 13:41 IST"
+      "google_query": "Shivtek Spechemi Invests INR 120 Crore in Gujarat to Enter India's Semiconductor Chemicals Market",
+      "image_url": "https://images.unsplash.com/photo-1581091226033-d5c48150dbaa?auto=format&fit=crop&w=1200&q=80&daily=2026337",
+      "timestamp": "2026-12-03 02:22 IST"
     },
     {
-      "id": "ece-ind-101",
+      "id": "ece-ind-103",
       "category": "india",
       "category_label": "India Semiconductor & ECE",
       "category_tamil": "இந்திய செமிகண்டக்டர் & ECE",
       "category_badge_color": "amber",
-      "title": "Tata Electronics & Intel Form Strategic Packaging Partnership for Dholera Fab Cleanroom",
-      "title_tamil": "டாடா எலக்ட்ரானிக்ஸ் & இன்டெல் கூட்டு: தோலேரா சிப் உற்பத்தி ஆலைக்கான ஒப்பந்தம் கையெழுத்தானது!",
-      "summary": "Tata Electronics has finalized a landmark engineering collaboration with Intel Foundry Services to license advanced packaging methodologies and 2.5D/3D chiplet interconnect technologies for its upcoming $11-billion commercial semiconductor fab in Dholera, Gujarat.",
-      "summary_tamil": "டாடா எலக்ட்ரானிக்ஸ் நிறுவனம் குஜராத் மாநிலம் தோலேராவில் அமைத்து வரும் ரூ.91,000 கோடி மதிப்பிலான செமிகண்டக்டர் ஆலைக்காக, அமெரிக்காவின் முன்னணி இன்டெல் நிறுவனத்துடன் மேம்பட்ட 2.5D/3D சிப் பேக்கேஜிங் தொழில்நுட்ப கூட்டு ஒப்பந்தம் செய்துள்ளது.",
+      "title": "Micron Sanand OSAT Facility Dispatches First Production BGA Memory Modules",
+      "title_tamil": "மைக்ரான் சனந்த் ஆலை: இந்தியாவில் தயாரிக்கப்பட்ட முதல் தலைமுறை BGA மெமரி சிப்புகள் ஏற்றுமதி!",
+      "summary": "Micron Technology's $2.75-billion assembly and test facility in Sanand, Gujarat, has officially dispatched its inaugural shipment of ball-grid array (BGA) packaged DRAM and SSD NAND memory modules for domestic and global tier-1 electronics brands.",
+      "summary_tamil": "குஜராத் சனந்தில் உள்ள மைக்ரான் நிறுவனத்தின் ரூ.22,500 கோடி மதிப்பிலான ஆலை, இந்தியாவில் முதன்முதலாக பேக்கேஜிங் மற்றும் டெஸ்டிங் செய்யப்பட்ட அதிவேக DRAM மற்றும் NAND மெமரி சிப்புகளை அதிகாரப்பூர்வமாக ஏற்றுமதி செய்துள்ளது.",
       "tags": [
-        "Tata Electronics",
-        "Intel Foundry",
-        "Dholera Fab",
-        "2.5D Packaging",
-        "India Semiconductor"
+        "Micron India",
+        "Sanand OSAT",
+        "DRAM Memory",
+        "NAND Flash",
+        "Semiconductor Assembly"
       ],
-      "illustration_type": "cleanroom",
-      "photo_theme": "cleanroom_lithography",
+      "illustration_type": "packaging",
+      "photo_theme": "semiconductor_silicon_die",
       "key_highlights": [
-        "Focuses on 28nm and 40nm planar nodes with a technology transfer roadmap into FinFET architecture",
-        "Enables high-bandwidth interconnects for industrial automotive processors and power PMICs",
-        "Training program initiated for 800 Indian silicon engineers at Intel's Oregon and Hillsboro facilities",
-        "Ground cleanroom piling completed; first test wafers scheduled for rollout by early 2027"
+        "Features automated laser wafer dicing, wire bonding, high-speed thermal cycle screening, and molding",
+        "Phase-1 cleanroom spans 500,000 sq ft equipped with Class 1000 and Class 100 clean bays",
+        "Processes LPDDR5X mobile memory and PCIe Gen4 solid-state storage products",
+        "Marks a milestone in anchoring global semiconductor assembly giants on Indian soil"
       ],
       "key_highlights_tamil": [
-        "28nm மற்றும் 40nm சிப் தயாரிப்புடன் தொடங்கி, எதிர்காலத்தில் FinFET தொழில்நுட்பத்திற்கு மாறும் திட்டம்",
-        "தானியங்கி கார்கள் மற்றும் தொழில்துறை மைக்ரோசிப்புகளுக்கு தேவையான அதிவேக பேக்கேஜிங் வசதி",
-        "அமெரிக்க இன்டெல் ஆராய்ச்சி கூடங்களில் 800 இந்திய பொறியாளர்களுக்கு நேரடி பயிற்சி திட்டம்",
-        "தோலேரா ஆலை கிளீன்ரூம் கட்டுமானப் பணிகள் முடிந்து 2027 தொடக்கத்தில் முதல் சிப் சோதனை நடத்தப்படும்"
+        "அதிநவீன லேசர் வேஃபர் கட்டிங், ஒயர் பாண்டிங் மற்றும் வெப்ப பரிசோதனை கொண்ட தானியங்கி ஆலை",
+        "5 லட்சம் சதுர அடியில் ஐஎஸ்ஓ சான்றிதழ் பெற்ற கிளீன்ரூம் மற்றும் தூய ஆய்வகங்கள் அமைப்பு",
+        "ஸ்மார்ட்போன்களுக்கான அதிவேக LPDDR5X ரேம் மற்றும் PCIe Gen4 எஸ்எஸ்டி மெமரி கார்டுகள் உற்பத்தி",
+        "இந்தியாவில் சர்வதேச செமிகண்டக்டர் உற்பத்தி சகாப்தத்தை தொடங்கி வைத்துள்ள பெருமை"
       ],
-      "source": "India Semiconductor Mission & Tata Corporate Desk",
-      "author": "Semiconductor Strategy Group",
-      "read_time": "4 min read",
-      "google_query": "Tata Electronics Intel partnership Dholera semiconductor fab",
-      "image_url": "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1200&q=80&daily=2026336",
-      "timestamp": "2026-12-02 13:11 IST"
+      "source": "Micron Technology India & ISM Review",
+      "author": "Silicon Supply Chain Desk",
+      "read_time": "3 min read",
+      "google_query": "Micron Sanand Gujarat OSAT memory module shipment",
+      "image_url": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=1200&q=80&daily=2026337",
+      "timestamp": "2026-12-03 01:52 IST"
     },
     {
-      "id": "ece-ind-102",
+      "id": "ece-ind-104",
       "category": "india",
       "category_label": "India Semiconductor & ECE",
       "category_tamil": "இந்திய செமிகண்டக்டர் & ECE",
       "category_badge_color": "amber",
-      "title": "C-DoT & MeitY Roll Out 100% Indigenous 5G Standalone Core & Open-RAN Hardware",
-      "title_tamil": "சி-டாட் & மத்திய அரசு: 100% உள்நாட்டு தொழில்நுட்பத்தில் உருவான 5G ஸ்டாண்ட்அலோன் நெட்வொர்க் அறிமுகம்!",
-      "summary": "The Centre for Development of Telematics (C-DoT) alongside premier telecom hardware consortia has completed commercial deployment trials of an indigenous 5G Standalone Core and Open-RAN baseband unit across BSNL enterprise network rings.",
-      "summary_tamil": "மத்திய தொலைத்தொடர்பு ஆராய்ச்சி அமைப்பான சி-டாட் (C-DoT), பாரத் சஞ்சார் நிகாம் (BSNL) நெட்வொர்க்கில் 100% உள்நாட்டிலேயே வடிவமைக்கப்பட்ட 5G ஸ்டாண்ட்அலோன் கோர் மற்றும் ஓபன்-ரான் (Open-RAN) டவர்களை வெற்றிகரமாக நிறுவியுள்ளது.",
+      "title": "DRDO Uttam Active Electronically Scanned Array (AESA) Radar Completes Flight Trials",
+      "title_tamil": "டிஆர்டிஓ உத்தம் ரேடார்: தேஜாஸ் போர் விமானங்களுக்கான உள்நாட்டு AESA ரேடார் வான்வெளி சோதனை வெற்றி!",
+      "summary": "The Electronics and Radar Development Establishment (LRDE) under DRDO has successfully completed high-altitude flight trials of the indigenous Uttam AESA fire-control radar integrated onto the Tejas Mk1A fighter aircraft.",
+      "summary_tamil": "டிஆர்டிஓ-வின் எல்ஆர்டிஇ (LRDE) ஆய்வகம் உள்நாட்டிலேயே உருவாக்கிய 'உத்தம்' ஏசா (AESA) ரேடாரை தேஜாஸ் எம்கே1ஏ போர் விமானத்தில் பொருத்தி, இமயமலை போன்ற அதீத உயர வான்வெளிகளில் வெற்றிகரமாக சோதித்துள்ளது.",
       "tags": [
-        "C-DoT",
-        "5G Standalone",
-        "Open-RAN",
-        "Indigenous Telecom",
-        "BSNL 5G"
+        "DRDO Uttam",
+        "AESA Radar",
+        "Tejas Mk1A",
+        "Defense Avionics",
+        "Gallium Nitride T/R Modules"
       ],
-      "illustration_type": "telecom",
+      "illustration_type": "radar",
       "photo_theme": "telecom_rf_radar",
       "key_highlights": [
-        "Complies fully with 3GPP Release 16/17 specifications for network slicing and ultra-reliable low latency (URLLC)",
-        "Baseband unit features Shakti RISC-V co-processors managing control plane protocol stacks",
-        "Tested to handle over 100,000 simultaneous active data sessions with 99.999% telecommunications carrier uptime",
-        "Slated for export to neighboring South Asian and African nations seeking sovereign telecom hardware"
+        "Employs over 900 solid-state Gallium Nitride (GaN) transmit/receive (T/R) multi-chip modules",
+        "Simultaneously tracks 64 aerial and maritime targets with high jam-resistance and low probability of intercept (LPI)",
+        "Fully indigenous software algorithms executing on dual fault-tolerant DSP multicore cards",
+        "Cleared for serial production by Hindustan Aeronautics Limited (HAL) and Bharat Electronics Limited (BEL)"
       ],
       "key_highlights_tamil": [
-        "சர்வதேச 3GPP ரிலீஸ் 16/17 விதிகளுக்கு உட்பட்டு உருவான மிக குறைந்த தாமதம் கொண்ட நெட்வொர்க் கட்டமைப்பு",
-        "கட்டுப்பாட்டு அமைப்புகளில் உள்நாட்டு 'சக்தி' RISC-V பிராசஸர்களை கொண்டு இயங்கும் அலைவரிசை யூனிட்",
-        "ஒரே நேரத்தில் 1 லட்சம் வாடிக்கையாளர்களின் அதிவேக இணைய தொடர்புகளை 99.999% நம்பகத்தன்மையுடன் கையாளும்",
-        "ஆப்பிரிக்க மற்றும் ஆசிய நட்பு நாடுகளுக்கு இந்தியாவின் உள்நாட்டு 5G தொழில்நுட்பத்தை ஏற்றுமதி செய்ய திட்டம்"
+        "900-க்கும் மேற்பட்ட காலியம் நைட்ரைடு (GaN) டிரான்ஸ்மிட்/ரிசீவர் மாட்யூல்கள் கொண்ட அதிநவீன அமைப்பு",
+        "எதிரிகளின் ரேடார் ஜாமர்களை முறியடித்து ஒரே நேரத்தில் 64 வான் மற்றும் கடல் இலக்குகளை துல்லியமாக கண்காணிக்கும்",
+        "இரட்டை பாதுகாப்பு கொண்ட DSP பிராசஸர்களில் இயங்கும் 100% உள்நாட்டு வழிநடத்து மென்பொருள்",
+        "இந்துஸ்தான் ஏரோநாட்டிக்ஸ் (HAL) மற்றும் பாரத் எலக்ட்ரானிக்ஸ் (BEL) நிறுவனங்கள் மூலம் தொடர் உற்பத்திக்கு அனுமதி"
       ],
-      "source": "Department of Telecommunications (DoT) Press Release",
-      "author": "Telecom Research Directorate",
+      "source": "Defense Research and Development Organisation (DRDO) Dispatch",
+      "author": "Avionics Radar Systems Directorate",
       "read_time": "4 min read",
-      "google_query": "C-DoT indigenous 5G standalone core Open-RAN BSNL",
-      "image_url": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=80&daily=2026336",
-      "timestamp": "2026-12-02 12:41 IST"
+      "google_query": "DRDO Uttam AESA radar Tejas Mk1A flight trials",
+      "image_url": "https://images.unsplash.com/photo-1516849841032-87cbac4d88f7?auto=format&fit=crop&w=1200&q=80&daily=2026337",
+      "timestamp": "2026-12-03 01:22 IST"
     },
     {
       "id": "ece-live-5",
@@ -481,49 +481,10 @@
       "category_label": "Worldwide ECE Frontier",
       "category_tamil": "சர்வதேச ECE செய்திகள்",
       "category_badge_color": "purple",
-      "title": "TSMC asks Texas for tax incentives to build semiconductor manufacturing campus",
-      "title_tamil": "நேரலை செய்தி: TSMC asks Texas for tax incentives to build semiconductor manufacturing campus",
-      "summary": "Live industry dispatch via KJZZ: TSMC asks Texas for tax incentives to build semiconductor manufacturing campus. Real-time coverage on ongoing electronics supply chain shifts, semiconductor manufacturing developments, and hardware research.",
-      "summary_tamil": "KJZZ நேரலை செய்தி அறிக்கை: TSMC asks Texas for tax incentives to build semiconductor manufacturing campus. மின்னணு உற்பத்தி, செமிகண்டக்டர் தொழில்நுட்பம் மற்றும் வன்பொருள் வடிவமைப்பு குறித்த உடனடி தகவல்.",
-      "tags": [
-        "Live Breaking",
-        "Semiconductor News",
-        "KJZZ",
-        "Industry Update"
-      ],
-      "illustration_type": "cleanroom",
-      "photo_theme": "semiconductor_silicon_die",
-      "key_highlights": [
-        "Reported directly by KJZZ on Tue, 01 Dec 2026",
-        "Critical update impacting global and national electronics engineering pipelines",
-        "Direct verification and tracking available via live Google News feed",
-        "Archived into ECE Daily News real-time research register"
-      ],
-      "key_highlights_tamil": [
-        "KJZZ ஊடகம் மூலம் நேரடியாக உறுதிப்படுத்தப்பட்ட செய்தி",
-        "மின்னணு பொறியியல் மற்றும் செமிகண்டக்டர் துறையில் முக்கிய தாக்கம்",
-        "கூகுள் நியூஸ் நேரலை வழியாக முழுமையான கட்டுரையை படிக்கலாம்",
-        "தினசரி ECE செய்திகள் காப்பகத்தில் பதிவு செய்யப்பட்டது"
-      ],
-      "source": "KJZZ (Live News)",
-      "live_link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQM3prTnBvVmRiS0NFZWtQemtwSExObkRXY0pwbHhHa1czSDZXRi02MV9CTl9GTXFnbHBwUkZ6c19UcmlOTDhFblZvVnNDRUFBWnZ5bDlJQ1NjN2xQa0NUeURuaVQ3QjFiVnNZNmhLX0dvZU1YUXdtUVhGd2xnZHhuTlMyd2t4SlI2ZWtpdFdUSDRlVXprZmxWeDE1QTFuT2RpZEVxdV84T3E3R2g3MzVDZEJwb090QkQxdGJr?oc=5",
-      "author": "KJZZ Technology Desk",
-      "read_time": "2 min read",
-      "google_query": "TSMC asks Texas for tax incentives to build semiconductor manufacturing campus",
-      "image_url": "https://images.unsplash.com/photo-1591488320449-011701bb6704?auto=format&fit=crop&w=1200&q=80&daily=2026336",
-      "timestamp": "2026-12-02 12:11 IST"
-    },
-    {
-      "id": "ece-live-6",
-      "is_live": true,
-      "category": "worldwide",
-      "category_label": "Worldwide ECE Frontier",
-      "category_tamil": "சர்வதேச ECE செய்திகள்",
-      "category_badge_color": "purple",
-      "title": "ASML vs. Taiwan Semiconductor: Which Chip Stock Is a Better Buy for 2027?",
-      "title_tamil": "நேரலை செய்தி: ASML vs. Taiwan Semiconductor: Which Chip Stock Is a Better Buy for 2027?",
-      "summary": "Live industry dispatch via The Motley Fool: ASML vs. Taiwan Semiconductor: Which Chip Stock Is a Better Buy for 2027?. Real-time coverage on ongoing electronics supply chain shifts, semiconductor manufacturing developments, and hardware research.",
-      "summary_tamil": "The Motley Fool நேரலை செய்தி அறிக்கை: ASML vs. Taiwan Semiconductor: Which Chip Stock Is a Better Buy for 2027?. மின்னணு உற்பத்தி, செமிகண்டக்டர் தொழில்நுட்பம் மற்றும் வன்பொருள் வடிவமைப்பு குறித்த உடனடி தகவல்.",
+      "title": "ASML vs. Intel: Which Semiconductor Stock Is a Better Buy for 2027?",
+      "title_tamil": "நேரலை செய்தி: ASML vs. Intel: Which Semiconductor Stock Is a Better Buy for 2027?",
+      "summary": "Live industry dispatch via The Motley Fool: ASML vs. Intel: Which Semiconductor Stock Is a Better Buy for 2027?. Real-time coverage on ongoing electronics supply chain shifts, semiconductor manufacturing developments, and hardware research.",
+      "summary_tamil": "The Motley Fool நேரலை செய்தி அறிக்கை: ASML vs. Intel: Which Semiconductor Stock Is a Better Buy for 2027?. மின்னணு உற்பத்தி, செமிகண்டக்டர் தொழில்நுட்பம் மற்றும் வன்பொருள் வடிவமைப்பு குறித்த உடனடி தகவல்.",
       "tags": [
         "Live Breaking",
         "Semiconductor News",
@@ -533,7 +494,7 @@
       "illustration_type": "cleanroom",
       "photo_theme": "semiconductor_silicon_die",
       "key_highlights": [
-        "Reported directly by The Motley Fool on Tue, 01 Dec 2026",
+        "Reported directly by The Motley Fool on Wed, 02 Dec 2026",
         "Critical update impacting global and national electronics engineering pipelines",
         "Direct verification and tracking available via live Google News feed",
         "Archived into ECE Daily News real-time research register"
@@ -545,88 +506,127 @@
         "தினசரி ECE செய்திகள் காப்பகத்தில் பதிவு செய்யப்பட்டது"
       ],
       "source": "The Motley Fool (Live News)",
-      "live_link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbEZqcTU5T1FXR2VSTE1kMG41bVI5dkVZNk1GTHR6c3NDdVdVdjUwR2NJcUZlY25fLVRkUXd2MGpBSWNJdkUtdlp1QW82ejl3Rm1xMEFBdzVyMXNDN05EZFB1QW5uMzFZd1V0VUl4TEhQb3RHZFBpZE9XZnFjbE9YSUpvZHpqdjE2RTVrNVhrZ3NQUVg2eWhCODhsVWRyY1JPT3dNQWRiWC1KaTVOUVNYWmNCQlU2R1RwWS1yc2dOdks?oc=5",
+      "live_link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRTZoLTl0R1ZRZ2E1WXJvRXQ0MmRSdjRfZ3ZVR0l2UUZyUkMtcWFlM2RQRlZkdkVtV0pDNWFNcm8wVHRvWmNhTEt5amNOVFQtVm1nV29lbDNGdFVJM2Mxd0NiRWE5ZVB6OENtQWV3LTR3Rmh0NlpYUjBYanREV0x6NXdSMV9NbWs0VEFnTVBFWUd2aXFJTVhQTHI3dGdxYnRPeElsaE1Bc1E4dVF3M2duRXJNTjZ2enJX?oc=5",
       "author": "The Motley Fool Technology Desk",
       "read_time": "2 min read",
-      "google_query": "ASML vs. Taiwan Semiconductor: Which Chip Stock Is a Better Buy for 2027?",
-      "image_url": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=1200&q=80&daily=2026336",
-      "timestamp": "2026-12-02 11:41 IST"
+      "google_query": "ASML vs. Intel: Which Semiconductor Stock Is a Better Buy for 2027?",
+      "image_url": "https://images.unsplash.com/photo-1591488320449-011701bb6704?auto=format&fit=crop&w=1200&q=80&daily=2026337",
+      "timestamp": "2026-12-03 00:52 IST"
     },
     {
-      "id": "ece-ww-101",
+      "id": "ece-live-6",
+      "is_live": true,
       "category": "worldwide",
       "category_label": "Worldwide ECE Frontier",
       "category_tamil": "சர்வதேச ECE செய்திகள்",
       "category_badge_color": "purple",
-      "title": "Intel 18A Node Successfully Powers on Panther Lake with RibbonFET & PowerVia",
-      "title_tamil": "இன்டெல் 18A பிராசஸர் சாதனை: 1.8 நானோமீட்டர் ரிப்பன்பெட் & பவர்வியா சிப் வெற்றிகரமான இயக்கம்!",
-      "summary": "Intel CEO Pat Gelsinger confirmed that Intel's flagship sub-2nm process node, 'Intel 18A', has achieved first silicon power-on and operating system boot for client processor Panther Lake and server silicon Clearwater Forest.",
-      "summary_tamil": "இன்டெல் நிறுவனம் தனது அதிநவீன 1.8 நானோமீட்டர் (18A) தொழில்நுட்பத்தில் உருவான 'பாந்தர் லேக்' பிராசஸரை விண்டோஸ் இயங்குதளத்தில் வெற்றிகரமாக இயக்கி உலகளாவிய சாதனை படைத்துள்ளது.",
+      "title": "Taiwan Semiconductor Is Up 24% This Year but It's Lagging Behind Intel and AMD. Could TSM Stock Catch Up and Hit $500 in 2027? - 24/7 Wall St.",
+      "title_tamil": "நேரலை செய்தி: Taiwan Semiconductor Is Up 24% This Year but It's Lagging Behind Intel and AMD. Could TSM Stock Catch Up and Hit $500 in 2027? - 24/7 Wall St.",
+      "summary": "Live industry dispatch via 24/7 Wall St.: Taiwan Semiconductor Is Up 24% This Year but It's Lagging Behind Intel and AMD. Could TSM Stock Catch Up and Hit $500 in 2027? - 24/7 Wall St.. Real-time coverage on ongoing electronics supply chain shifts, semiconductor manufacturing developments, and hardware research.",
+      "summary_tamil": "24/7 Wall St. நேரலை செய்தி அறிக்கை: Taiwan Semiconductor Is Up 24% This Year but It's Lagging Behind Intel and AMD. Could TSM Stock Catch Up and Hit $500 in 2027? - 24/7 Wall St.. மின்னணு உற்பத்தி, செமிகண்டக்டர் தொழில்நுட்பம் மற்றும் வன்பொருள் வடிவமைப்பு குறித்த உடனடி தகவல்.",
       "tags": [
-        "Intel 18A",
-        "RibbonFET",
-        "PowerVia",
-        "Sub-2nm",
-        "Backside Power"
+        "Live Breaking",
+        "Semiconductor News",
+        "24/7 Wall St.",
+        "Industry Update"
+      ],
+      "illustration_type": "cleanroom",
+      "photo_theme": "semiconductor_silicon_die",
+      "key_highlights": [
+        "Reported directly by 24/7 Wall St. on Wed, 02 Dec 2026",
+        "Critical update impacting global and national electronics engineering pipelines",
+        "Direct verification and tracking available via live Google News feed",
+        "Archived into ECE Daily News real-time research register"
+      ],
+      "key_highlights_tamil": [
+        "24/7 Wall St. ஊடகம் மூலம் நேரடியாக உறுதிப்படுத்தப்பட்ட செய்தி",
+        "மின்னணு பொறியியல் மற்றும் செமிகண்டக்டர் துறையில் முக்கிய தாக்கம்",
+        "கூகுள் நியூஸ் நேரலை வழியாக முழுமையான கட்டுரையை படிக்கலாம்",
+        "தினசரி ECE செய்திகள் காப்பகத்தில் பதிவு செய்யப்பட்டது"
+      ],
+      "source": "24/7 Wall St. (Live News)",
+      "live_link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNU1ZIRE9wN0tfTHA1S0hZeHpHeXBhREdnU080Qll0a2RfZFlfVG1LcE45Y0tsdDM3Uy1uTTh2Q0ZrdjZRbS01U3JTSEQ4UEVLMGg2YU9Zbk80bUhWalM3aTJWVHpGV1hZMVc1anFuQVpyR0hkMGZNRTROUGNxQ0JERFZLQTFYS3BTOG4ycnV6emVoQ1JkdXhWYjZTbHZfRGZWcUNvOVAyX2lFc1FGMnNKWGlkT2tOTl9UaHNhREhWbFJ3aUlsVDYybElRdzV2cWFoZmV2WmN3VzRhMlBGSHgwUDZ0eXZDbjEtdHlaRzc1MkZibDFvVmc5eA?oc=5",
+      "author": "24/7 Wall St. Technology Desk",
+      "read_time": "2 min read",
+      "google_query": "Taiwan Semiconductor Is Up 24% This Year but It's Lagging Behind Intel and AMD. Could TSM Stock Catch Up and Hit $500 in 2027? - 24/7 Wall St.",
+      "image_url": "https://images.unsplash.com/photo-1555680202-c86f0e12f086?auto=format&fit=crop&w=1200&q=80&daily=2026337",
+      "timestamp": "2026-12-03 00:22 IST"
+    },
+    {
+      "id": "ece-ww-103",
+      "category": "worldwide",
+      "category_label": "Worldwide ECE Frontier",
+      "category_tamil": "சர்வதேச ECE செய்திகள்",
+      "category_badge_color": "purple",
+      "title": "Applied Materials Unveils 300mm Atomic Layer Deposition System for 2nm Interconnects",
+      "title_tamil": "அப்ளைடு மெட்டீரியல்ஸ்: 2 நானோமீட்டர் சிப்புகளுக்கான அணு-அடுக்கு படிவு (ALD) உற்பத்தி கருவி அறிமுகம்!",
+      "summary": "Semiconductor manufacturing equipment leader Applied Materials has unveiled 'Producer Avila', an advanced 300mm atomic layer deposition (ALD) and chemical vapor deposition system engineered to deposit ultra-thin Ruthenium and Molybdenum barrierless metallization layers.",
+      "summary_tamil": "அமெரிக்காவின் அப்ளைடு மெட்டீரியல்ஸ் நிறுவனம், 2nm குறைக்கடத்தி சிப்புகளில் மின்சார கம்பிகளை ஒற்றை அணு அடுக்காக அமைக்கும் 'புரொடியூசர் அவிலா' என்ற புரட்சிகரமான இயந்திரத்தை அறிமுகப்படுத்தியுள்ளது.",
+      "tags": [
+        "Applied Materials",
+        "ALD Deposition",
+        "Ruthenium Interconnects",
+        "2nm Scaling",
+        "Wafer Processing"
+      ],
+      "illustration_type": "cleanroom",
+      "photo_theme": "cleanroom_lithography",
+      "key_highlights": [
+        "Replaces legacy copper interconnects with pure Ruthenium, reducing contact resistance by 25% at 10nm metal pitches",
+        "Single-atom layer thickness control maintains absolute dielectric breakdown reliability",
+        "Integrates in-situ vacuum transfer cluster modules preventing atmospheric oxidation",
+        "Adopted by leading Taiwan and US foundries for advanced logic and 3D NAND wafer processing"
+      ],
+      "key_highlights_tamil": [
+        "வழக்கமான காப்பருக்கு பதிலாக ருத்தேனியம் உலோகத்தை பயன்படுத்தி மின்தடையை 25% குறைக்கும் சாதனை",
+        "ஒற்றை அணு அளவிலான தடிமன் கட்டுப்பாட்டின் மூலம் சிப்பின் ஆயுளை பல மடங்கு அதிகரிக்கும்",
+        "காற்றில் உள்ள ஆக்சிஜன் பட்டு சிப் துருப்பிடிக்காமல் இருக்க முழுமையான வெற்றிட சூழலில் செயல்படும்",
+        "தைவான் மற்றும் அமெரிக்காவின் முன்னணி சிப் தயாரிப்பு நிறுவனங்கள் இதனை தங்கள் ஆலைகளில் இணைத்துள்ளன"
+      ],
+      "source": "Semiconductor International Review & Applied Materials",
+      "author": "Materials Science & Wafer Processing Division",
+      "read_time": "4 min read",
+      "google_query": "Applied Materials Producer Avila ALD 2nm Ruthenium interconnects",
+      "image_url": "https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?auto=format&fit=crop&w=1200&q=80&daily=2026337",
+      "timestamp": "2026-12-02 23:52 IST"
+    },
+    {
+      "id": "ece-ww-104",
+      "category": "worldwide",
+      "category_label": "Worldwide ECE Frontier",
+      "category_tamil": "சர்வதேச ECE செய்திகள்",
+      "category_badge_color": "purple",
+      "title": "Samsung Foundry Outlines 1.4nm SF1.4 Node Roadmap with Backside Power Network",
+      "title_tamil": "சாம்சங் ஃபவுண்ட்ரி அறிவிப்பு: 1.4 நானோமீட்டர் சிப் தயாரிப்பு மற்றும் பேக்சைட் பவர் திட்டம் வெளியீடு!",
+      "summary": "At the Samsung Foundry Forum, Samsung Electronics disclosed the engineering specifications for its sub-2nm 'SF1.4' process. Incorporating second-generation Multi-Bridge Channel FETs (MBCFETs) and Backside Power Delivery Networks (BSPDN), the architecture promises a 20% IPC boost and 35% smaller die footprint.",
+      "summary_tamil": "சாம்சங் நிறுவனம் தனது எதிர்கால 1.4 நானோமீட்டர் (SF1.4) குறைக்கடத்தி தயாரிப்பு திட்டங்களை அதிகாரப்பூர்வமாக வெளியிட்டுள்ளது. இதில் உள்ள இரண்டாம் தலைமுறை MBCFET மற்றும் பின்புற மின்சார விநியோக தொழில்நுட்பம் சிப்பின் பரப்பளவை 35% குறைக்கும்.",
+      "tags": [
+        "Samsung Foundry",
+        "1.4nm Node",
+        "BSPDN",
+        "MBCFET",
+        "Advanced Silicon"
       ],
       "illustration_type": "gaafet",
       "photo_theme": "semiconductor_silicon_die",
       "key_highlights": [
-        "RibbonFET Gate-All-Around (GAA) nanosheets deliver 15% better performance-per-watt over FinFETs",
-        "Industry-first PowerVia backside power delivery decouples power routing from signal interconnects",
-        "Defect density tracking below 0.40 D0, meeting volume production criteria for 2025 rollout",
-        "Major external fabless customers committing design tape-outs for AI acceleration silicon"
+        "Backside power grid frees up top metal layers exclusively for low-resistance signal interconnects",
+        "Reduces power-grid IR voltage drop by 18%, enabling higher sustained clock frequencies",
+        "Advanced extreme ultraviolet (EUV) double-patterning optimizing standard cell contact pitches",
+        "Customer silicon prototyping scheduled for early 2028 for generative AI hyperscalers"
       ],
       "key_highlights_tamil": [
-        "FinFET-ஐ விட 15% அதிக மின்திறன் வழங்கும் புதிய ரிப்பன்பெட் கேட்-ஆல்-அரவுண்ட் (GAA) தொழில்நுட்பம்",
-        "மின்சாரத்தை சிப்பின் பின்புறமாக செலுத்தும் உலகின் முதல் பவர்வியா (PowerVia) சாதனை",
-        "தொழிற்சாலை தயாரிப்பு அளவுகோலான 0.40 D0 குறைபாட்டு நிலையை எட்டி வெற்றிகரமான நிலை",
-        "சர்வதேச AI நிறுவனங்கள் தங்கள் அடுத்த தலைமுறை சிப்புகளை தயாரிக்க முன்பதிவு"
+        "சிப்பின் பின்புறம் மின்சார வயரிங் செல்வதால், முன்புறம் சிக்னல் கம்பிகள் மட்டுமே தடையின்றி இயங்கும் வசதி",
+        "மின்னழுத்த இழப்பை 18% குறைத்து அதிகபட்ச கிளாக் வேகத்தில் தடையின்றி செயல்பட அனுமதித்தல்",
+        "அதிநவீன EUV லேசர் லித்தோகிராபி மூலம் டிரான்சிஸ்டர்களின் அடர்த்தியை இருமடங்காக உயர்த்துதல்",
+        "2028 தொடக்கத்தில் சர்வதேச செயற்கை நுண்ணறிவு நிறுவனங்களுக்கு மாதிரி சிப்புகள் விநியோகம்"
       ],
-      "source": "Intel Technology Presentation & IEEE Spectrum",
-      "author": "Advanced Logic Technology Division",
+      "source": "Samsung Electronics Semiconductor Foundry Forum",
+      "author": "Logic Technology Development Team",
       "read_time": "4 min read",
-      "google_query": "Intel 18A Panther Lake RibbonFET PowerVia power on",
-      "image_url": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80&daily=2026336",
-      "timestamp": "2026-12-02 11:11 IST"
-    },
-    {
-      "id": "ece-ww-102",
-      "category": "worldwide",
-      "category_label": "Worldwide ECE Frontier",
-      "category_tamil": "சர்வதேச ECE செய்திகள்",
-      "category_badge_color": "purple",
-      "title": "ASML Ships Next-Gen High-NA EUV Scanner (0.55 NA TWINSCAN EXE:5000)",
-      "title_tamil": "ஏஎஸ்எம்எல் (ASML): 2 நானோமீட்டருக்கும் குறைவான சிப்புகளை அச்சிடும் ஹை-என்ஏ EUV இயந்திரம் ஏற்றுமதி!",
-      "summary": "Dutch photolithography monopoly ASML has completed delivery and initial cleanroom calibration of its commercial High-NA (0.55 Numerical Aperture) Extreme Ultraviolet lithography system, the TWINSCAN EXE:5000.",
-      "summary_tamil": "நெதர்லாந்தின் ஏஎஸ்எம்எல் (ASML) நிறுவனம், 2nm-க்கும் குறைவான நுண்ணிய சிப் வரிகளை துல்லியமாக அச்சிடக்கூடிய புதிய தலைமுறை ஹை-என்ஏ (High-NA) EUV லேசர் லித்தோகிராபி இயந்திரத்தை வாடிக்கையாளர்களுக்கு வழங்கியுள்ளது.",
-      "tags": [
-        "ASML High-NA",
-        "EUV Lithography",
-        "EXE:5000",
-        "0.55 NA",
-        "Sub-2nm Fabrication"
-      ],
-      "illustration_type": "euv",
-      "photo_theme": "cleanroom_lithography",
-      "key_highlights": [
-        "Enables 8nm critical dimension patterning in a single exposure without cost-prohibitive multi-patterning",
-        "Features anamorphic Zeiss optical mirrors delivering 8x magnification in Y-axis and 4x in X-axis",
-        "Priced at approximately $380 million per unit, weighing over 150 metric tons across 250 crates",
-        "Enables sub-2nm and 1.4nm transistor scaling through the end of the current decade"
-      ],
-      "key_highlights_tamil": [
-        "ஒரே ஒரு லேசர் ஒளியில் 8 நானோமீட்டர் அளவுள்ள சர்க்யூட் வரிகளை மிகத் துல்லியமாக வரையும் திறன்",
-        "ஜெர்மனியின் செய்ஸ் (Zeiss) நிறுவனம் பிரத்யேகமாக தயாரித்த பிரம்மாண்ட ஆடிக் கண்ணாடிகள் அமைப்பு",
-        "சுமார் 3,200 கோடி ரூபாய் ($380 Million) மதிப்புள்ள உலகின் மிக நுட்பமான அறிவியல் இயந்திரம்",
-        "2030 வரையிலான உலகின் அனைத்து 2nm மற்றும் 1.4nm மைக்ரோசிப்புகளின் உற்பத்தியை தீர்மானிக்கும்"
-      ],
-      "source": "ASML Corporate Veldhoven & SEMI Global Press",
-      "author": "Lithography Systems Engineering Directorate",
-      "read_time": "4 min read",
-      "google_query": "ASML High NA EUV scanner TWINSCAN EXE 5000",
-      "image_url": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80&daily=2026336",
-      "timestamp": "2026-12-02 10:41 IST"
+      "google_query": "Samsung Foundry 1.4nm SF1.4 roadmap backside power delivery",
+      "image_url": "https://images.unsplash.com/photo-1588508065123-287b28e013da?auto=format&fit=crop&w=1200&q=80&daily=2026337",
+      "timestamp": "2026-12-02 23:22 IST"
     }
   ]
 }
